@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #98BBf5;
+}
+
+.loader-container {
+    width: 320px;
+    height: 100px;
+    display: flex;
+    gap: 20px;
+}
+
+.loader-item-box {
+    position: absolute;
+    width: 140px;
+    height: 100px;
+}
+
+.loader-item {
+    background-color: #1C304F;
+    width: 40px;
+    height: 60px;
+    border-radius: 30px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 22px;
+}
+
+.loader-item-box {
+    width: 220px;
+    height: 60px;
+    border-radius: 10px;
+
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+
+.loader-item-1-box {
+    animation-name: loader-anim-1;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+}
+
+.loader-item-2-box {
+    padding-left: 80px;
+    animation-name: loader-anim-2;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+}
+
+.loader-item-3-box {
+    padding-left: 160px;
+    animation-name: loader-anim-3;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+}
+
+@keyframes loader-anim-1 {
+    0% {
+        transform: rotate(0deg) translateX(0px);}
+
+    50% {
+        transform: rotate(180deg) translateX(100px);
+    }
+
+    100% {
+        transform: rotate(180deg) translateX(20px);
+    }
+}
+
+@keyframes loader-anim-2 {
+    0% {
+        margin-left: 0px;
+    }
+
+    50% {
+        margin-left: -80px;
+    }
+
+    100% {
+        margin-left: -80px;
+    }
+}
+
+@keyframes loader-anim-3 {
+    0% {
+        transform: rotate(0) translateX(0);
+    }
+
+    50% {
+        transform: rotate(0) translateX(0);
+    }
+
+    100% {
+        transform: rotate(-180deg) translateX(-60px);
+    }
+}
+
+/*
+
+0
+33
+66
+100
+
+*/
